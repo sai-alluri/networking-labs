@@ -1,7 +1,7 @@
- DHCP Configuration Lab
+                                                                      -DHCP Configuration Lab-
 
  Objective
-Configure DHCP on a Cisco Router to automatically assign IP addresses to client PCs.
+ -Configure DHCP on a Cisco Router to automatically assign IP addresses to client PCs.
 
  Tools
 - Cisco Packet Tracer
@@ -23,4 +23,4 @@ Configure DHCP on a Cisco Router to automatically assign IP addresses to client 
 7. Verify using IP Configuration.
 
  Result
-Clients successfully received IP addresses automatically.
+-Clients successfully received IP addresses automatically.
